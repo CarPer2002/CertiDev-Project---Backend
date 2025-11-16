@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CertiDevService")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c6502aa0dd29cc86ab71739ab99ad8e1188e8e8b")]
 [assembly: System.Reflection.AssemblyProductAttribute("CertiDevService")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CertiDevService")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
